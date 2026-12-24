@@ -23,7 +23,14 @@ const tiers = [
 ];
 
 const trustLogos = [
-  "Philanthropists", "Lekki LCDA", "Ilesha Community",
+  "Pocari",
+  "Synlab",
+  "Evercare Hospital Lekki",
+  "Lakeshore Cancer Center",
+  "Everlasting Fountain Welfare Initiative",
+  "KINNECT",
+  "Axa Mansard",
+  "YALI",
 ];
 
 const partnershipInterests = [
@@ -113,9 +120,14 @@ const CorporatePartners = () => {
           <motion.h2 {...fadeUp} className="text-2xl sm:text-3xl font-bold text-foreground mb-10">
             Our Wall of Trust
           </motion.h2>
-          <div className="flex flex-wrap items-center justify-center gap-8 max-w-3xl mx-auto">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
             {trustLogos.map((logo, i) => (
-              <motion.div key={logo} {...fadeUp} transition={{ delay: i * 0.08, duration: 0.5 }} className="px-6 py-4 bg-muted/50 rounded-xl border border-border text-muted-foreground font-semibold text-sm">
+              <motion.div
+                key={logo}
+                {...fadeUp}
+                transition={{ delay: i * 0.06, duration: 0.5 }}
+                className="flex min-h-24 items-center justify-center rounded-xl border border-border bg-muted/40 px-5 py-4 text-center font-semibold text-sm text-foreground/75 transition-colors hover:border-primary/30 hover:bg-primary/5 hover:text-foreground"
+              >
                 {logo}
               </motion.div>
             ))}
