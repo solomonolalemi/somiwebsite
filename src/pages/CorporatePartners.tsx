@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { ShieldCheck, TrendingUp, Briefcase, Building, Flag, Users, Send } from "lucide-react";
 import SomiHeader from "@/components/SomiHeader";
 import SomiFooter from "@/components/SomiFooter";
+import PartnersWall from "@/components/PartnersWall";
 
 const fadeUp = {
   initial: { opacity: 0, y: 24 },
@@ -20,17 +21,6 @@ const businessCase = [
 const tiers = [
   { icon: Building, tier: "Tier 1", title: "In-Office Wellness Days", text: "We bring the screening to your headquarters. Perfect for International Men's Day, staff wellness weeks, or annual health checks.", featured: true },
   { icon: Flag, tier: "Tier 2", title: "Community Sponsorship", text: "Your company fully funds a mobile outreach in an underserved Local Government Area, directly impacting hundreds of men.", featured: false },
-];
-
-const trustLogos = [
-  "Pocari",
-  "Synlab",
-  "Evercare Hospital Lekki",
-  "Lakeshore Cancer Center",
-  "Everlasting Fountain Welfare Initiative",
-  "KINNECT",
-  "Axa Mansard",
-  "YALI",
 ];
 
 const partnershipInterests = [
@@ -115,25 +105,7 @@ const CorporatePartners = () => {
       </section>
 
       {/* Wall of Trust */}
-      <section className="py-16 lg:py-20">
-        <div className="container mx-auto px-4 lg:px-8 text-center">
-          <motion.h2 {...fadeUp} className="text-2xl sm:text-3xl font-bold text-foreground mb-10">
-            Our Wall of Trust
-          </motion.h2>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
-            {trustLogos.map((logo, i) => (
-              <motion.div
-                key={logo}
-                {...fadeUp}
-                transition={{ delay: i * 0.06, duration: 0.5 }}
-                className="flex min-h-24 items-center justify-center rounded-xl border border-border bg-muted/40 px-5 py-4 text-center font-semibold text-sm text-foreground/75 transition-colors hover:border-primary/30 hover:bg-primary/5 hover:text-foreground"
-              >
-                {logo}
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <PartnersWall />
 
       {/* Lead Capture Form */}
       <section className="py-20 lg:py-28 bg-foreground">
