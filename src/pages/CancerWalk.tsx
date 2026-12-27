@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { ArrowDownRight, ArrowRight, CalendarDays, Check, Clock3, Heart, MapPin, Route, ShieldCheck, Users } from "lucide-react";
 import { Link } from "react-router-dom";
+import PartnersWall from "@/components/PartnersWall";
 
 const registrationFormUrl = "https://docs.google.com/forms/d/e/1FAIpQLScPFBUlANGtbpflULxzVYOe4LItiPmdEHDjXKIrYnRY8tuZTg/viewform";
 
@@ -147,6 +148,8 @@ const CancerWalk = () => {
           </div>
         </div>
       </section>
+
+      <PartnersWall className="bg-[#f8f7f1]" />
 
       <section className="bg-[#a7df4c] px-5 py-20 lg:px-10 lg:py-24"><div className="mx-auto grid max-w-7xl gap-10 md:grid-cols-[1fr_auto] md:items-center"><div><p className="text-sm font-bold uppercase tracking-[0.25em] text-[#062d3a]/65">Support the cause</p><h2 className="mt-4 max-w-3xl text-4xl font-black leading-none tracking-[-0.05em] sm:text-6xl">Can&apos;t join the walk? You can still move the mission forward.</h2><p className="mt-5 max-w-2xl text-lg leading-8 text-[#062d3a]/70">Your support helps SOMI create prostate cancer awareness, connect men to screening, and make early action possible for more families.</p></div><div className="flex flex-wrap gap-3"><a href="mailto:care@savingourmen.com?subject=I%20want%20to%20support%20Cancer%20Walk%202026" className="inline-flex items-center gap-3 rounded-full bg-[#062d3a] px-7 py-4 font-bold text-white transition-transform hover:scale-105"><Heart className="h-5 w-5" /> Support SOMI</a><a href="tel:+2347078199819" className="inline-flex items-center gap-3 rounded-full border-2 border-[#062d3a] px-7 py-4 font-bold text-[#062d3a] transition-colors hover:bg-[#062d3a]/10"><Users className="h-5 w-5" /> Partner with us</a></div></div></section>
 
